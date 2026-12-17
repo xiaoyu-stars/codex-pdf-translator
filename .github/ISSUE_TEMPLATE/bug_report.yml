@@ -1,0 +1,38 @@
+name: 使用问题或排版异常
+description: 提交可复现的安装、翻译或排版问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传真实论文、个人路径、任务目录、凭据或含未公开内容的截图。安全问题请阅读 SECURITY.md。
+  - type: input
+    id: system
+    attributes:
+      label: 运行环境
+      placeholder: Windows 11 / Python 3.12 / v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出错阶段
+      options:
+        - 安装或初始化
+        - 提取与回填
+        - 术语与翻译
+        - 精排与复核
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 如何复现
+      description: 请使用仓库内的气温简报或自制数据，写明最小步骤、预期结果和实际表现。
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 脱敏后的报错或核对结果
+      render: text

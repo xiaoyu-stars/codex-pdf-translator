@@ -1,0 +1,4 @@
+interface:
+  display_name: "BabelDOC 论文翻译与精排"
+  short_description: "保留原图与公式，宋体和 Arial 按 1.5 倍行距生成中文与中英对照 PDF"
+  default_prompt: "用 $babeldoc-pdf-translate 把这篇论文译成简体中文，按默认的 1.5 倍行距版式输出中文译本和中英对照 PDF。"

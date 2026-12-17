@@ -1,0 +1,22 @@
+{
+  "URBAN CLIMATE / FIELD NOTES": "城市气候  /  观测手记",
+  "RESEARCH NOTE 01": "研究简报  01",
+  "We placed one sensor in the open and a second under a tree canopy. Both instruments were mounted at the same height above the paving. The sensors recorded air temperature every two hours from noon to early evening.": "我们在露天和树冠下各放置了一台传感器，两台仪器距铺装地面的高度相同。从正午到傍晚，传感器每隔两小时记录一次气温。",
+  "The largest difference occurred at 14:00, when the shaded sensor recorded 29.0 °C and the exposed sensor recorded 33.0 °C.": "14:00 两处温差最大。树荫下的传感器读数为 29.0 °C，阳光直射处为 33.0 °C。",
+  "One afternoon cannot establish a general rule. A follow-up study would repeat these measurements on windy and cloudy days, then compare sites with different amounts of tree cover.": "仅凭一个下午的观测结果，还无法得出普遍规律。后续研究可在多风和多云天气下重复测量，再比较树冠覆盖程度不同的场地。",
+  "As the sun moved lower in the sky, the gap between the two sites narrowed. By 18:00 the difference was half the peak value.": "随着太阳高度逐渐降低，两处的温差也随之缩小。到 18:00，温差已降至峰值的一半。",
+  "A comparison of two nearby sensors illustrates how tree shade can change the temperature recorded on a paved courtyard during the hottest part of the day.": "我们对比相邻两台传感器的读数，观察一天中最热时段树荫对铺装庭院气温的影响。",
+  "We defined the cooling effect as the difference between the two readings. A positive value indicates cooler air under the canopy.": "我们用两处读数之差衡量降温效果。差值为正，表示树冠下的空气更凉爽。",
+  "Figure 1. Air temperature in degrees Celsius at the two sites. Each point represents one reading.": "图 1　两地气温（°C）。各点代表一次读数。",
+  "Table 1. Temperatures and differences are reported in degrees Celsius.": "表 1　气温和温差的单位均为摄氏度。",
+  "How a canopy softens a hot afternoon": "炎热的午后，树冠能降温多少？",
+  "Illustrative data for a translation example": "本例采用模拟数据，仅用于演示翻译效果",
+  "Interpreting the pattern": "如何理解温差变化",
+  "Measuring the difference": "如何测量温差",
+  "Temperature through the day": "午后气温变化",
+  "Paired readings": "两处测点的读数",
+  "Sun": "日照",
+  "Shade": "树荫",
+  "Time": "时刻",
+  "Gap": "温差"
+}
