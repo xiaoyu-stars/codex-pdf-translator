@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Portable tests. These never install into a real Codex profile or call a model."""
 
 import hashlib
@@ -56,6 +57,21 @@ class InstallerTests(unittest.TestCase):
         )
         self.assertEqual(role["name"], "pdf_translator")
         self.assertIn("$babeldoc-pdf-translate", role["developer_instructions"])
+
+    def test_installed_skill_carries_the_project_license(self):
+        self.run_install()
+        license_text = (ROOT / "LICENSE").read_text(encoding="utf8")
+        self.assertIn("GNU AFFERO GENERAL PUBLIC LICENSE", license_text)
+        self.assertIn("Version 3, 19 November 2007", license_text)
+        skill = self.home / install.SKILL
+        self.assertEqual((skill / "LICENSE").read_text("utf8"), license_text)
+        self.assertIn("license: AGPL-3.0-only", (skill / "SKILL.md").read_text("utf8"))
+        for path in [self.home / install.FILES[-1], *(skill / "scripts").glob("*.py")]:
+            self.assertTrue(
+                path.read_text("utf8").startswith(
+                    "# SPDX-License-Identifier: AGPL-3.0-only"
+                )
+            )
 
     def test_custom_file_stops_all_writes(self):
         role = self.home / "agents/pdf_translator.toml"

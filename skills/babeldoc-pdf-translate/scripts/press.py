@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Codex paper layout. Work from an inspected BabelDOC monolingual proof."""
 
 import argparse

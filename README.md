@@ -4,6 +4,7 @@
 
 [![Tests](https://github.com/xiaoyu-stars/codex-pdf-translator/actions/workflows/ci.yml/badge.svg)](https://github.com/xiaoyu-stars/codex-pdf-translator/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/xiaoyu-stars/codex-pdf-translator)](https://github.com/xiaoyu-stars/codex-pdf-translator/releases/latest)
+[![License AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue)](LICENSE)
 
 在 Codex 里附上英文论文，得到**中文译本**和**左原文、右中文的逐页对照 PDF**。Codex 翻译文本，[BabelDOC](https://github.com/funstory-ai/BabelDOC) 解析与回填版面，本地排版脚本保护图表、公式和表格。改行距时可以沿用审定的译文。
 
@@ -47,7 +48,7 @@
 
 3. 新开 Codex 对话，附上 PDF，使用顶部的指令。如果当前环境支持子 Agent，也可以说“请让 pdf_translator 把这篇论文翻译成中文，并检查每页的公式和图表”。
 
-安装器读取 `CODEX_HOME`，默认使用 `~/.codex`。只安装一份 Agent 配置和六个 Skill 文件，不改全局 `config.toml`。预检不会写文件。安装器遇到无法识别的同名文件会停止，更新已知旧版时先备份。详见[配置、升级和卸载](使用说明.md)。
+安装器读取 `CODEX_HOME`，默认使用 `~/.codex`。只安装一份 Agent 配置和七个 Skill 文件（含许可证），不改全局 `config.toml`。预检不会写文件。安装器遇到无法识别的同名文件会停止，更新已知旧版时先备份。详见[配置、升级和卸载](使用说明.md)。
 
 ## 先用示例试跑
 
@@ -74,4 +75,14 @@ python examples/render_demo.py --out work/field-notes
 
 翻译使用当前 Codex 会话的服务与用量，无需另配翻译 API 密钥。原文片段会进入会话。处理保密文档前请确认允许这样使用。任务目录包含原文、译文、路径和页面预览，请勿公开上传。
 
-项目依赖 [BabelDOC](https://github.com/funstory-ai/BabelDOC)、[PyMuPDF](https://github.com/pymupdf/PyMuPDF) 和本地字体。仓库不分发独立字体文件、模型、凭据或第三方论文。各依赖和字体遵循各自的许可。项目自身尚未指定开源许可证。
+项目依赖 [BabelDOC](https://github.com/funstory-ai/BabelDOC)、[PyMuPDF](https://github.com/pymupdf/PyMuPDF) 和本地字体。仓库不分发独立字体文件、模型、凭据或第三方论文。各依赖和字体遵循各自的许可。
+
+## 开源许可
+
+除另有说明外，本项目的原创代码、Agent 配置、Skill、文档和自制示例采用 [GNU Affero 通用公共许可证第 3 版](LICENSE)（`AGPL-3.0-only`，仅限第 3 版）。
+
+- **使用和修改**　允许个人、科研及商业使用。按许可证要求保留声明、标明修改，并在分发时履行相应的源码提供义务。
+- **网络服务**　如果修改本程序并允许用户通过网络与修改版交互，应向这些用户显著提供免费获取该版本对应源码的途径。详见[第 13 条](https://www.gnu.org/licenses/agpl-3.0.html#section13)。
+- **论文和译文**　使用本工具不会自动改变输入文档及普通译文的授权，也不要求公开这些文档。请另行确认所处理内容和字体的使用权限。
+
+[BabelDOC 0.8.2](https://pypi.org/project/BabelDOC/0.8.2/) 标注为 AGPL-3.0。[PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright) 提供 AGPL 和商业授权选项。本项目的许可只覆盖本项目有权授权的内容。

@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · [Download](https://github.com/xiaoyu-stars/codex-pdf-translator/releases/latest) · [Demo](examples/README.md) · [Security](SECURITY.md)
 
+[![License AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue)](LICENSE)
+
 Translate an English paper in Codex and export a Chinese reading copy and a side-by-side PDF. The original appears on the left. The Chinese page on the right uses SimSun and Arial at 9.5 pt with 14.25 pt line spacing.
 
 [![An original field note and its Chinese reading copy](docs/assets/preview.png)](docs/assets/preview.png)
@@ -40,4 +42,12 @@ The demo runs extraction, matches saved translations by source text, builds a pr
 
 Codex translates the text in the active session. Normal usage applies and document excerpts reach the model service. No extra translation API key is needed. Keep job folders private. They may contain text, file paths and page images.
 
-[BabelDOC](https://github.com/funstory-ai/BabelDOC), [PyMuPDF](https://github.com/pymupdf/PyMuPDF) and fonts have their own licenses. This project has no separate open-source license yet. See the [workflow](docs/workflow.md) and [contribution guide](CONTRIBUTING.md) for implementation details in Chinese.
+[BabelDOC](https://github.com/funstory-ai/BabelDOC), [PyMuPDF](https://github.com/pymupdf/PyMuPDF) and fonts have their own licenses. See the [workflow](docs/workflow.md) and [contribution guide](CONTRIBUTING.md) for implementation details in Chinese.
+
+## License
+
+Unless otherwise noted, this project's original code, agent configuration, skill, documentation and sample materials are licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+
+Commercial use is permitted. When sharing copies, preserve notices, identify modifications and meet the applicable source requirements. If you modify this program and let users interact with that version remotely over a network, prominently offer those users access to its corresponding source at no charge. See [section 13](https://www.gnu.org/licenses/agpl-3.0.html#section13).
+
+Processing a document does not automatically apply this license to the input or its translation. Third-party materials remain subject to their own terms. [BabelDOC 0.8.2](https://pypi.org/project/BabelDOC/0.8.2/) lists AGPL-3.0. [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright) offers AGPL and commercial licensing options.

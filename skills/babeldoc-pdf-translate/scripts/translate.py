@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """BabelDOC two-pass, file-backed bridge for translation by the active Codex session."""
 import argparse
 from contextlib import contextmanager

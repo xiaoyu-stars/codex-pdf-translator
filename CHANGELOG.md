@@ -1,5 +1,11 @@
 # 更新记录
 
+## [v0.1.1](https://github.com/xiaoyu-stars/codex-pdf-translator/releases/tag/v0.1.1) · 2026-12-19
+
+- 明确项目采用 [AGPL-3.0-only](LICENSE)。仓库、发布包及单独安装的 Skill 均附许可证全文。
+- 为 Agent、Skill 和 Python 脚本添加许可标识，在中英文说明中解释使用范围、网络服务和译文的授权边界。
+- 安装器支持从 v0.1.0 升级并备份被替换的原始文件。新增安装后许可证一致性检查。翻译和排版逻辑保持不变。
+
 ## [v0.1.0](https://github.com/xiaoyu-stars/codex-pdf-translator/releases/tag/v0.1.0) · 2026-12-18
 
 首个公开打包版本。

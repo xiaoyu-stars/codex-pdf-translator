@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Line breaking and PDF text drawing for Chinese and Latin scientific typography."""
 
 from pathlib import Path

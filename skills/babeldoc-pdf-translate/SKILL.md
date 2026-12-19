@@ -1,5 +1,6 @@
 ---
 name: babeldoc-pdf-translate
+license: AGPL-3.0-only
 description: 用 BabelDOC 翻译 PDF 和学术论文，保护原图、公式和分栏，输出中文译本及左原右译对照版。适用于附件或路径加“翻译一下”、PDF 全文保排版、已有译文重排和调整行距。中文论文阅读版默认宋体、Arial 和 1.5 倍行距。仅问答、文献摘要、提取文字时无需使用。
 ---
 

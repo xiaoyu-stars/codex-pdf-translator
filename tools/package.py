@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Build a deterministic ZIP from a short allowlist and write SHA256SUMS.txt."""
 
 import argparse
@@ -10,11 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from install import FILES  # noqa: E402
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 NAME = f"codex-pdf-translator-v{VERSION}"
 CONTENTS = [
     *FILES,
     "install.py",
+    "LICENSE",
     "README.md",
     "README.en.md",
     "使用说明.md",

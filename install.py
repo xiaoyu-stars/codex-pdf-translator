@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Install the personal Codex agent and its skill. Never touch unrelated files."""
 
 import argparse
@@ -20,6 +21,7 @@ FILES = [
         "references/press.md",
         "agents/openai.yaml",
         "SKILL.md",
+        "LICENSE",
     )
 ] + ["agents/pdf_translator.toml"]
 KNOWN = {
@@ -39,15 +41,30 @@ PREVIEW = {
 }
 
 
+# Release v0.1.0, before SPDX notices. Ignore only line endings and final blank lines.
+RELEASE_010 = {
+    SKILL
+    + "SKILL.md": "e580c77803b9ec03990700d9758bdc423191ab6a2870b7e789a57731ca0cb31d",
+    "agents/pdf_translator.toml": "550575f83f7952386e9327f9c9479cb49ce2d2035c617a036699935b9730cd13",
+    SKILL
+    + "scripts/press.py": "861b06e23b396d0a66c57a677a9a57acd72266cb23c684ccd73dfe8a34084b48",
+    SKILL
+    + "scripts/press_text.py": "5b249e81ef043cc2f2cf16ba033e0c3eff5b80e75a6ff4f65ffebecdc07c5e9f",
+    SKILL
+    + "scripts/translate.py": "43d380d3739647bfd9a06613a38ddbcb99efca1e77d8f3ec1bacbd38f995bb33",
+}
+
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def equivalent(old, data):
+def normalize(text):
     # Git and the preview installer differ in line endings and final blank lines.
-    def normalize(text):
-        return text.replace(b"\r\n", b"\n").rstrip(b"\n")
+    return text.replace(b"\r\n", b"\n").rstrip(b"\n")
 
+
+def equivalent(old, data):
     return old is not None and normalize(old) == normalize(data)
 
 
@@ -92,6 +109,7 @@ def main():
             continue
         if old is not None and not (
             sha(old) == KNOWN.get(rel)
+            or sha(normalize(old)) == RELEASE_010.get(rel)
             or sha(old.replace(b"\r\n", b"\n")) == PREVIEW.get(rel)
         ):
             raise ValueError("已有同名文件且内容无法识别，未覆盖 " + str(p))

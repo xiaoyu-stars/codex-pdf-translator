@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Rebuild the synthetic example using saved text, without calling a translator."""
 
 import argparse

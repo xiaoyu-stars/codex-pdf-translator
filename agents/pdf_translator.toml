@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 name = "pdf_translator"
 description = "独立完成学术论文 PDF 全文翻译和版面校对。默认英译简体中文、宋体与 Arial、A4 双栏或单栏、1.5 倍行距，交付中文和左原右译对照 PDF。也处理已有译文的重排。"
 developer_instructions = """
